@@ -1,0 +1,240 @@
+/* RaidGuild theme pack (reign "Louchi"): the RaidGuild brand storybook as a token override of app.css.
+   https://brand-storybook-production.up.railway.app (Foundations / Brand Tokens, Typography, Primitives).
+   Values: feature 002 plan, "Design system v2". Guide to packs: docs/theming.md.
+
+   Fonts: free faces only. The Louchi display face (Last Duel) is a commercial site asset and is not
+   bundled; the display stack falls back to Afacad Flux (OFL), as the storybook declares. Ubuntu and
+   Ubuntu Mono ship under the Ubuntu Font Licence (fonts/UbuntuMono-UFL.txt). */
+@font-face {
+  font-family: "Afacad Flux";
+  src: url("fonts/AfacadFlux-Variable.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu";
+  src: url("fonts/Ubuntu-Variable.ttf") format("truetype");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Mono";
+  src: url("fonts/UbuntuMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ubuntu Mono";
+  src: url("fonts/UbuntuMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Light palette and every non-palette token. */
+:root {
+  /* Brand palette (Louchi) */
+  --rg-parchment: #efe9d7;
+  --rg-card: #f5f0e2;
+  --rg-ink: #102d2c;
+  --rg-deep-teal: #0a292b;
+  --rg-navy: #191e4e;
+  --rg-coral: #ee3c78;
+  --rg-coral-deep: #9e2f58;
+  --rg-cyan: #b8e0df;
+  --rg-lime: #d7e34d;
+  --rg-brick: #b84031;
+  /* Colors. Brand coral on parchment is 3.1:1, so text links and filled buttons use the deeper coral. */
+  --bg: var(--rg-parchment);
+  --surface: var(--rg-card);
+  --surface-2: #e2e9df;
+  --fg: var(--rg-ink);
+  --muted: #3e5d59;
+  --line: #cbd9d3;
+  --line-strong: #9db2ac;
+  --accent: var(--rg-coral-deep);
+  --accent-bright: var(--rg-coral);
+  --accent-soft: #f7d3df;
+  --on-accent: var(--rg-parchment);
+  --ok: #4f5a1c;
+  --ok-soft: #e8edb4;
+  --warn: #1f5c5a;
+  --warn-soft: var(--rg-cyan);
+  --err: var(--rg-brick);
+  --err-soft: #f3d9d2;
+  --untrusted: #667325;
+  --accent-edge: var(--accent-bright);
+  /* Sidebar: dark ink with an acid-lime current item */
+  --nav-bg: var(--rg-ink);
+  --nav-fg: var(--rg-parchment);
+  --nav-muted: #a7bdb7;
+  --nav-line: rgba(239, 233, 215, 0.18);
+  --nav-edge: var(--nav-bg);
+  --nav-hover-bg: rgba(239, 233, 215, 0.1);
+  --nav-current-bg: var(--rg-lime);
+  --nav-current-fg: var(--rg-ink);
+  --nav-link: var(--nav-fg);
+  --nav-btn-border: rgba(239, 233, 215, 0.4);
+  /* Pills: small, 6 px corners, solid brand fills */
+  --pill-bg: transparent;
+  --pill-fg: var(--fg);
+  --pill-border: var(--line-strong);
+  --pill-accent-bg: var(--rg-coral);
+  --pill-accent-fg: var(--rg-ink);
+  --pill-ok-bg: var(--rg-lime);
+  --pill-ok-fg: var(--rg-ink);
+  --pill-warn-bg: var(--rg-cyan);
+  --pill-warn-fg: var(--rg-ink);
+  --pill-err-bg: var(--rg-brick);
+  --pill-err-fg: var(--rg-parchment);
+  --pill-pad: 2px 8px;
+  --pill-weight: 700;
+  --pill-tracking: 0.02em;
+  /* Hero band: deep ink with a lime, coral and cyan base line */
+  --hero-bg: var(--rg-ink);
+  --hero-fg: var(--rg-parchment);
+  --hero-muted: #d9e4df;
+  --hero-eyebrow: var(--rg-lime);
+  --hero-accent: var(--rg-coral);
+  --hero-button-bg: var(--rg-coral);
+  --hero-button-fg: var(--rg-ink);
+  --hero-rule: linear-gradient(90deg, var(--rg-lime) 0 33%, var(--rg-coral) 33% 66%, var(--rg-cyan) 66% 100%);
+  --hero-border: 0;
+  --principle-rule: var(--rg-lime);
+  /* Type: display and headings uppercase with tight tracking (the Louchi rule) */
+  --display: "Last Duel", "Afacad Flux", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --body: "Ubuntu", "Segoe UI", system-ui, sans-serif;
+  --mono: "Ubuntu Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --leading: 1.55;
+  --heading-weight: 500;
+  --heading-transform: uppercase;
+  --heading-tracking: -0.005em;
+  --heading-leading: 1.15;
+  --h1-size: 30px;
+  --h1-leading: 1;
+  --h2-size: var(--t-xl);
+  --h3-weight: 700;
+  --label-font: var(--mono);
+  --underline-offset: 2px;
+  --stat-size: 36px;
+  --stat-weight: 600;
+  --brand-font: var(--display);
+  --brand-weight: 400;
+  --brand-transform: uppercase;
+  --brand-tracking: 0.02em;
+  --brand-leading: 1;
+  --brand-gap: 6px;
+  /* Buttons: Ubuntu bold, uppercase, slight tracking, 8 px corners */
+  --button-weight: 700;
+  --button-transform: uppercase;
+  --button-tracking: 0.04em;
+  --button-pad: 8px 16px;
+  --secondary-bg: transparent;
+  --secondary-fg: var(--fg);
+  --secondary-border: var(--fg);
+  --quiet-fg: var(--accent);
+  --quiet-border: transparent;
+  /* Tabs, stat tiles, form fields */
+  --tab-current-fg: var(--fg);
+  --attention-fg: var(--accent);
+  --attention-border: var(--accent-bright);
+  --attention-bar: var(--accent-bright);
+  --input-pad: 8px 10px;
+  --input-border: var(--line-strong);
+  /* Shape */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-button: 8px;
+  --r-pill: 6px;
+  --nav-w: 232px;
+}
+/* Dark (navy) palette: both dark selectors, as the plan requires. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: var(--rg-navy);
+    --surface: #252a61;
+    --surface-2: #163949;
+    --fg: var(--rg-parchment);
+    --muted: var(--rg-cyan);
+    --line: #3e5d68;
+    --line-strong: #58808a;
+    --accent: #ee709a;
+    --accent-bright: var(--rg-coral);
+    --accent-soft: #3a2547;
+    --on-accent: var(--rg-navy);
+    --ok: #c7d13f;
+    --ok-soft: #2a3a22;
+    --warn: #8fe3ef;
+    --warn-soft: #173c4d;
+    --err: #f08a7a;
+    --err-soft: #4a2228;
+    --untrusted: #c7d13f;
+    --nav-bg: #06141f;
+    --nav-fg: var(--rg-parchment);
+    --nav-muted: #8fb3b0;
+    --nav-current-bg: var(--rg-lime);
+    --nav-current-fg: #06141f;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: var(--rg-navy);
+  --surface: #252a61;
+  --surface-2: #163949;
+  --fg: var(--rg-parchment);
+  --muted: var(--rg-cyan);
+  --line: #3e5d68;
+  --line-strong: #58808a;
+  --accent: #ee709a;
+  --accent-bright: var(--rg-coral);
+  --accent-soft: #3a2547;
+  --on-accent: var(--rg-navy);
+  --ok: #c7d13f;
+  --ok-soft: #2a3a22;
+  --warn: #8fe3ef;
+  --warn-soft: #173c4d;
+  --err: #f08a7a;
+  --err-soft: #4a2228;
+  --untrusted: #c7d13f;
+  --nav-bg: #06141f;
+  --nav-fg: var(--rg-parchment);
+  --nav-muted: #8fb3b0;
+  --nav-current-bg: var(--rg-lime);
+  --nav-current-fg: #06141f;
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* Extra rules where a token would be silly. */
+.nav-group a[aria-current="page"] {
+  font-weight: 700;
+}
+.shell-nav .brand small {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+thead th {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.hero h1,
+.hero .display {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.hero h1 .accent-word,
+.hero .display .accent-word {
+  font-style: italic;
+}
+.principles .card:nth-child(3n + 2) {
+  border-top-color: var(--rg-coral);
+}
+.principles .card:nth-child(3n) {
+  border-top-color: var(--rg-cyan);
+}
+.site-footer .mark {
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}

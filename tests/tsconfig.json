@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["node"],
+    "paths": {
+      "@mm/contracts": ["../packages/contracts/src/index.ts"],
+      "@mm/core": ["../packages/core/src/index.ts"],
+      "@mm/db": ["../packages/db/src/index.ts"]
+    }
+  },
+  "include": ["./**/*.ts"]
+}

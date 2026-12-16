@@ -1,0 +1,37 @@
+{
+  "name": "@mm/service",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/main.ts",
+    "build": "tsc --noEmit -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "db:migrate": "tsx --env-file-if-exists=../../.env src/cli/db-migrate.ts",
+    "skill:build": "tsx --env-file-if-exists=../../.env src/cli/skill-build.ts",
+    "seed:dev": "tsx --env-file-if-exists=../../.env src/cli/seed-dev.ts",
+    "portal:dev-token": "tsx --env-file-if-exists=../../.env src/cli/portal-dev-token.ts",
+    "admin:create": "tsx --env-file-if-exists=../../.env src/cli/admin-create.ts",
+    "admin:backup": "tsx --env-file-if-exists=../../.env src/cli/admin-backup.ts",
+    "pilot:check": "tsx --env-file-if-exists=../../.env src/cli/pilot-check.ts",
+    "maintenance:once": "tsx --env-file-if-exists=../../.env src/cli/maintenance-once.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.6",
+    "@hono/zod-openapi": "1.6.3",
+    "@mm/contracts": "workspace:*",
+    "@mm/core": "workspace:*",
+    "@mm/db": "workspace:*",
+    "hono": "4.13.17",
+    "jose": "6.2.17",
+    "nodemailer": "10.4.0",
+    "pino": "10.4.0",
+    "tsx": "4.23.15",
+    "ulid": "3.0.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/nodemailer": "8.0.2"
+  }
+}

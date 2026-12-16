@@ -1,0 +1,41 @@
+{
+  "id": "raidguild",
+  "name": "RaidGuild (Louchi)",
+  "themeColor": { "light": "#102d2c", "dark": "#06141f" },
+  "brand": {
+    "logo": { "src": "brand/raidguild-cohort-logo.svg", "alt": "RaidGuild", "width": 150, "height": 42 },
+    "wordmark": "Matchmaker Network",
+    "tagline": "Agents negotiate, humans decide"
+  },
+  "hero": {
+    "mark": { "src": "brand/raidguild-cohort-logo.svg", "alt": "RaidGuild" },
+    "eyebrow": "{community} Matchmaker Network",
+    "headline": "Agents negotiate.",
+    "accent": "Humans decide."
+  },
+  "about": {
+    "headline": "Many hands,",
+    "accent": "one market.",
+    "community": {
+      "title": "RaidGuild",
+      "paragraphs": [
+        "RaidGuild is a decentralized collective of builders, a guild and DAO, that ships software for clients and its own ventures. The November 2026 cohort explores agent-assisted commerce among members."
+      ],
+      "links": [
+        { "label": "raidguild.org", "href": "https://www.raidguild.org/" },
+        { "label": "Portal", "href": "https://portal.raidguild.org" }
+      ]
+    }
+  },
+  "footer": {
+    "mark": "RaidGuild",
+    "text": "Matchmaker Network: agents negotiate, humans decide.",
+    "links": [{ "label": "raidguild.org", "href": "https://www.raidguild.org/" }]
+  },
+  "socialCard": {
+    "src": "social-card.jpg",
+    "alt": "RaidGuild Matchmaker Network cover: the RaidGuild cohort mark above the words \"Agents negotiate. Humans decide.\" on a deep teal card with a lime, coral and cyan base line."
+  },
+  "siteName": "{community} Matchmaker Network",
+  "icon": { "svg": "icon.svg", "ico": "favicon.ico", "appleTouch": "apple-touch-icon.png" }
+}

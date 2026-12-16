@@ -1,0 +1,15 @@
+/* Ledger theme pack: the baseline.
+
+   Ledger is the design that static/app.css renders on its own: its tokens (light and dark) live in
+   app.css, so this file adds nothing. It is the template for a new community pack:
+
+   1. Copy this directory (static/themes/ledger/) to static/themes/<id>/ and edit theme.json.
+   2. Override the tokens of the contract in this file, in light (:root) and in BOTH dark selectors
+      (@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { ... } } and
+      :root[data-theme="dark"] { ...; color-scheme: dark }). Tokens left alone keep the Ledger values.
+   3. Add fonts or marks under fonts/ and brand/ (only ones the community may redistribute) and
+      reference them relative to this file.
+   4. Set WEB_THEME=<id>.
+
+   See static/themes/raidguild/theme.css for a complete example and docs/theming.md
+   for the token contract. */

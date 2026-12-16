@@ -1,0 +1,8 @@
+dist
+docs/skill.md
+apps/service/static
+node_modules
+pnpm-lock.yaml
+packages/db/migrations
+apps/service/src/skill/templates
+docs/contracts

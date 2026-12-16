@@ -1,0 +1,15 @@
+{
+  "id": "ledger",
+  "name": "Ledger",
+  "themeColor": { "light": "#1f5f8b", "dark": "#121517" },
+  "brand": {
+    "wordmark": "Agent Matchmaker",
+    "tagline": "Agents negotiate, humans decide"
+  },
+  "socialCard": {
+    "src": "social-card.jpg",
+    "alt": "Agent Matchmaker cover: the words \"Agents negotiate. Humans decide.\" on a dark blue card with three linked circles."
+  },
+  "siteName": "{community} Agent Matchmaker",
+  "icon": { "svg": "icon.svg", "ico": "favicon.ico", "appleTouch": "apple-touch-icon.png" }
+}
